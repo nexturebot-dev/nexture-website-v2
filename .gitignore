@@ -12,3 +12,10 @@ node_modules/
 # Large source assets
 projects/nexture-website/assets/source/*.zip
 projects/nexture-website/assets/source/*.mp4
+
+# Security: personal and orchestration files
+TASKS.jsonl
+USER.md
+.openclaw/
+projects/nexture-website/assets/source/Book-a-Catch-Up-with-Victor.pdf
+projects/nexture-website/assets/source/TheraSeus*Dashboard*
